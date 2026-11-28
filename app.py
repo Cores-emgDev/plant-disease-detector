@@ -8,7 +8,7 @@ from PIL import Image
 import gradio as gr
 
 MODEL_PATH = "best_plant_model.pth"
-MODEL_URL = "[https://github.com/rashid-minhas123/plant-disease-detector/releases/download/v1.0/best_plant_model.pth](https://github.com/rashid-minhas123/plant-disease-detector/releases/download/v1.0/best_plant_model.pth)"
+MODEL_URL = "MODEL_URL = "https://github.com/rashid-minhas123/plant-disease-detector/releases/download/v1.0/best_plant_model.pthhttps://github.com/rashid-minhas123/plant-disease-detector/releases/download/v1.0/best_plant_model.pth"
 
 if not os.path.exists(MODEL_PATH):
     print("Downloading model weights...")

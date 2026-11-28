@@ -8,7 +8,7 @@ from PIL import Image
 import gradio as gr
 
 MODEL_PATH = "best_plant_model.pth"
-MODEL_URL = "PASTE_YOUR_GITHUB_RELEASE_URL_HERE"
+MODEL_URL = "sha256:639c58a4ea020346bc8075af00090d436c4006e463fec1d9154ad6ed269dd6ac"
 
 if not os.path.exists(MODEL_PATH):
     print("Downloading model weights...")
